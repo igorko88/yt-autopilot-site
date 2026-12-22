@@ -2,8 +2,8 @@ name: Long Video (weekly)
 
 on:
   schedule:
-    # Щонеділі 15:00 UTC = 17:00 за Києвом взимку (публікація о 19:00)
-    - cron: '0 15 * * 0'
+    # Щонеділі 10:00 UTC = 12:00 за Києвом взимку (публікація о 14:00)
+    - cron: '0 10 * * 0'
   workflow_dispatch:
 
 permissions:
